@@ -1,4 +1,4 @@
-# Informe de Práctica · RA2: El Jukebox con AJAX
+# Informe de Práctica · RA3: El Jukebox con AJAX
 
 **Alumno:** Alejandro  
 **Módulo:** 0613 Desenvolupament Web en Entorn Servidor  
