@@ -8,7 +8,8 @@ iniciarPagina('Jukebox');
 ?>
 <p>Hola, <?= escapar($_SESSION['alias']) ?>.</p>
 <nav>
-    <a href="canciones.php">Gestionar catálogo</a>
+    <a href="canciones.php">Gestionar catálogo (Clásico)</a> | 
+    <a href="canciones-ajax.php">Gestionar catálogo con AJAX</a>
 </nav>
 <section aria-labelledby="player-title">
     <h2 id="player-title">Reproductor</h2>

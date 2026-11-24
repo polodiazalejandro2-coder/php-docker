@@ -1,6 +1,6 @@
 <?php
 
-function iniciarPagina(string $title): void
+function iniciarPagina(string $title, string $extraHead = ''): void
 {
     ?>
     <!DOCTYPE html>
@@ -9,6 +9,7 @@ function iniciarPagina(string $title): void
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title><?= escapar($title) ?> · Jukebox</title>
+        <?= $extraHead ?>
     </head>
     <body>
     <main>

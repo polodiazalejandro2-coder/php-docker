@@ -22,8 +22,9 @@ try {
 iniciarPagina('Catálogo de canciones');
 ?>
 <nav>
-    <a href="home.php">Inicio</a>
-    <a href="cancion-nueva.php">Añadir canción</a>
+    <a href="home.php">Inicio / Reproductor</a> | 
+    <a href="cancion-nueva.php">Añadir canción (clásico)</a> | 
+    <a href="canciones-ajax.php">Versión con AJAX (sin recarga)</a>
 </nav>
 <?php if ($songs === []) { ?>
     <p>Todavía no hay canciones.</p>
